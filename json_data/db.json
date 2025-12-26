@@ -1,0 +1,18 @@
+{
+  "Emp": [
+    {
+      "id": 1,
+      "name": "Pratik",
+      "role": "Developer",
+      "skill": "React JS",
+      "address": "Pune"
+    },
+    {
+      "id": 2,
+      "name": "Nikhil",
+      "role": "Developer",
+      "skill": "JS",
+      "address": "Nashik"
+    }
+  ]
+}
